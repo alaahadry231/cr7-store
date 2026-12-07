@@ -16,10 +16,9 @@ import {
   Wallet,
   BarChart3,
   Menu,
-  X,
-  LogOut,
 } from "lucide-react";
 import LogoutButton from "@/components/admin/LogoutButton";
+import ThemeToggle from "@/components/ThemeToggle";
 
 export default function AdminLayoutClient({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -144,7 +143,8 @@ export default function AdminLayoutClient({ children }: { children: React.ReactN
             </div>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2">
+            <ThemeToggle />
             <LogoutButton />
           </div>
         </header>

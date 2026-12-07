@@ -1,21 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  /* الألوان الأساسية */
-  --primary-navy: #172554;
-  --primary-blue: #2563EB;
+  /* الوضع النهاري (الافتراضي) */
   --background: #F8FAFC;
   --card: #FFFFFF;
   --text-main: #0F172A;
   --text-secondary: #64748B;
+  --border: #E2E8F0;
+  --primary-blue: #2563EB;
+  --primary-navy: #172554;
   --success: #16A34A;
   --danger: #DC2626;
   --warning: #F59E0B;
-  --border: #E2E8F0;
-  
-  /* الخطوط */
-  --font-cairo: var(--font-cairo);
-  --font-tajawal: var(--font-tajawal);
+}
+
+.dark {
+  /* الوضع الليلي */
+  --background: #0F172A;
+  --card: #1E293B;
+  --text-main: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --border: #334155;
+  --primary-blue: #3B82F6;
+  --primary-navy: #1E3A8A;
+  --success: #22C55E;
+  --danger: #EF4444;
+  --warning: #FBBF24;
 }
 
 @theme inline {
@@ -45,32 +55,11 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
 }
 
-/* Scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-::-webkit-scrollbar-track {
-  background: #F1F5F9;
-}
-::-webkit-scrollbar-thumb {
-  background: #CBD5E1;
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #94A3B8;
-}
-
-/* Smooth transitions */
-* {
-  transition: all 0.2s ease-in-out;
-}
-
-/* كلاسات للأرقام المالية */
+/* الأرقام */
 .price, .number {
   font-family: var(--font-tajawal), sans-serif;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  letter-spacing: -0.02em;
 }
 
 .text-amount {
@@ -83,12 +72,30 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 1.75rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
-  letter-spacing: -0.03em;
 }
 
 .text-amount-xl {
   font-size: 2.25rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
-  letter-spacing: -0.03em;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s ease-in-out;
 }
