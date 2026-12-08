@@ -15,7 +15,7 @@ const tajawal = Tajawal({
 });
 
 export const metadata: Metadata = {
-  title: "CR7 Store | نظام إدارة المحل",
+  title: "AH STORE | نظام إدارة المحل",
   description: "نظام متكامل لإدارة المحلات والمخزون والفواتير",
 };
 

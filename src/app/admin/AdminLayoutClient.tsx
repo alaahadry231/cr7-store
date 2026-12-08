@@ -70,7 +70,7 @@ export default function AdminLayoutClient({ children }: { children: React.ReactN
   const SidebarContent = () => (
     <>
       <div className="p-6 border-b border-[var(--border)]">
-        <h1 className="text-2xl font-bold text-[var(--primary-navy)]">CR7 Store</h1>
+        <h1 className="text-2xl font-bold text-[var(--primary-navy)]">AH STORE</h1>
         <p className="text-xs text-[var(--text-secondary)] mt-1">نظام إدارة المحل</p>
       </div>
 
@@ -139,7 +139,7 @@ export default function AdminLayoutClient({ children }: { children: React.ReactN
               <h1 className="text-lg font-bold text-[var(--text-main)]">
                 {currentPage?.label || "لوحة التحكم"}
               </h1>
-              <p className="text-xs text-[var(--text-secondary)]">CR7 Store</p>
+              <p className="text-xs text-[var(--text-secondary)]">AH STORE</p>
             </div>
           </div>
 

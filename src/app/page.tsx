@@ -6,7 +6,7 @@ export default function Home() {
     <div className="min-h-screen flex items-center justify-center bg-slate-50 px-4">
       <div className="w-full max-w-md text-center space-y-8">
         <div>
-          <h1 className="text-5xl font-bold text-blue-900 mb-3">CR7 Store</h1>
+          <h1 className="text-5xl font-bold text-blue-900 mb-3">AH STORE</h1>
           <p className="text-slate-500 text-lg">نظام إدارة المحل والمخزون</p>
         </div>
         <div className="bg-[var(--card)] border border-slate-200 rounded-2xl p-8 shadow-sm">
@@ -20,7 +20,7 @@ export default function Home() {
             <ArrowLeft size={18} />
           </Link>
         </div>
-        <p className="text-xs text-slate-400">© 2026 CR7 Store. جميع الحقوق محفوظة.</p>
+        <p className="text-xs text-slate-400">© 2026 AH STORE. جميع الحقوق محفوظة.</p>
       </div>
     </div>
   );

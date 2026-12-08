@@ -44,7 +44,7 @@ export default function LoginPage() {
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-[var(--primary-navy)] mb-2">CR7 Store</h1>
+          <h1 className="text-4xl font-bold text-[var(--primary-navy)] mb-2">AH STORE</h1>
           <p className="text-[var(--text-secondary)]">نظام إدارة المحل</p>
         </div>
 
@@ -107,7 +107,7 @@ export default function LoginPage() {
         </div>
 
         <p className="text-center text-xs text-[var(--text-secondary)] mt-6">
-          © 2026 CR7 Store. جميع الحقوق محفوظة.
+          © 2026 AH STORE. جميع الحقوق محفوظة.
         </p>
       </div>
     </div>
