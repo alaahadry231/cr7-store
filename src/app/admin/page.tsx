@@ -84,8 +84,8 @@ export default async function AdminDashboard() {
         {/* الصندوق */}
         <div className="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 hover:shadow-md transition-shadow">
           <div className="flex items-center justify-between mb-3">
-            <div className="w-10 h-10 bg-purple-500/10 text-purple-400 border border-purple-500/20 rounded-lg flex items-center justify-center">
-              <Wallet className="text-purple-600" size={20} />
+            <div className="w-10 h-10 bg-teal-500/10 text-teal-400 border border-teal-500/20 rounded-lg flex items-center justify-center">
+              <Wallet className="text-teal-600" size={20} />
             </div>
             <ArrowUpRight className={cashBalance >= 0 ? "text-[var(--success)]" : "text-[var(--danger)]"} size={20} />
           </div>
