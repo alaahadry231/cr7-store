@@ -15,7 +15,7 @@ export default function LogoutButton() {
   return (
     <button
       onClick={handleLogout}
-      className="flex items-center gap-2 text-sm text-red-400 hover:text-red-300 bg-red-500/10 hover:bg-red-500/20 px-4 py-2 rounded-lg transition-colors"
+      className="flex items-center gap-2 text-sm text-red-400 hover:text-red-300 bg-red-500/10 text-red-400 border border-red-500/200/10 hover:bg-red-500/10 text-red-400 border border-red-500/200/20 px-4 py-2 rounded-lg transition-colors"
     >
       <LogOut size={16} />
       تسجيل الخروج

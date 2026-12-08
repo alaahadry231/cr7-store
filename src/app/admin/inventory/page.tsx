@@ -71,7 +71,7 @@ export default function InventoryPage() {
                   <tr key={p.id} className="hover:bg-[var(--background)] transition-colors">
                     <td className="p-4 text-sm font-medium text-[var(--text-main)]">{p.name}</td>
                     <td className="p-4">
-                      <span className={`inline-flex px-2.5 py-1 rounded-full text-xs font-bold ${p.quantity <= p.min_quantity ? 'bg-red-50 text-[var(--danger)]' : 'bg-green-50 text-[var(--success)]'}`}>
+                      <span className={`inline-flex px-2.5 py-1 rounded-full text-xs font-bold ${p.quantity <= p.min_quantity ? 'bg-red-500/10 text-red-400 border border-red-500/20 text-[var(--danger)]' : 'bg-green-500/10 text-green-400 border border-green-500/20 text-[var(--success)]'}`}>
                         {p.quantity}
                       </span>
                     </td>

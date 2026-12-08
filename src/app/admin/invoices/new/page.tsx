@@ -108,7 +108,7 @@ export default function NewInvoicePage() {
 
       <form onSubmit={handleSubmit} className="space-y-6">
         {error && (
-          <div className="bg-red-50 border border-red-200 text-[var(--danger)] p-3 rounded-lg text-sm">{error}</div>
+          <div className="bg-red-500/10 text-red-400 border border-red-500/20 border border-red-200 text-[var(--danger)] p-3 rounded-lg text-sm">{error}</div>
         )}
 
         {/* البطاقة 1: معلومات الفاتورة */}
@@ -167,7 +167,7 @@ export default function NewInvoicePage() {
               <Package className="text-[var(--primary-blue)]" size={20} />
               <h2 className="text-lg font-bold text-[var(--text-main)]">المنتجات</h2>
             </div>
-            <button type="button" onClick={addItem} className="flex items-center gap-1.5 text-sm text-[var(--primary-blue)] hover:text-[#1d4ed8] font-medium bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+            <button type="button" onClick={addItem} className="flex items-center gap-1.5 text-sm text-[var(--primary-blue)] hover:text-[#1d4ed8] font-medium bg-blue-500/10 text-blue-400 border border-blue-500/20 px-3 py-1.5 rounded-lg transition-colors">
               <Plus size={16} /> إضافة منتج
             </button>
           </div>

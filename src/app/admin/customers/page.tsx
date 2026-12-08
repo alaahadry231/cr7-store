@@ -51,7 +51,7 @@ export default async function AdminCustomersPage() {
                     <td className="p-4 text-sm font-medium text-[var(--text-main)]">{c.name}</td>
                     <td className="p-4 text-sm text-[var(--text-secondary)] font-mono">{c.phone || '---'}</td>
                     <td className="p-4">
-                      <span className={`inline-flex px-2.5 py-1 rounded-full text-xs font-bold ${Number(c.balance) > 0 ? 'bg-red-50 text-[var(--danger)]' : 'bg-green-50 text-[var(--success)]'}`}>
+                      <span className={`inline-flex px-2.5 py-1 rounded-full text-xs font-bold ${Number(c.balance) > 0 ? 'bg-red-500/10 text-red-400 border border-red-500/20 text-[var(--danger)]' : 'bg-green-500/10 text-green-400 border border-green-500/20 text-[var(--success)]'}`}>
                         {Number(c.balance).toLocaleString()} ل.س
                       </span>
                     </td>

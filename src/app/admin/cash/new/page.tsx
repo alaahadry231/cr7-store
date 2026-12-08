@@ -63,7 +63,7 @@ export default function NewCashTransactionPage() {
       {/* الفورم */}
       <form onSubmit={handleSubmit} className="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 space-y-5 shadow-sm">
         {error && (
-          <div className="bg-red-50 border border-red-200 text-[var(--danger)] p-3 rounded-lg text-sm">{error}</div>
+          <div className="bg-red-500/10 text-red-400 border border-red-500/20 border border-red-200 text-[var(--danger)] p-3 rounded-lg text-sm">{error}</div>
         )}
 
         {/* نوع الحركة */}
@@ -75,7 +75,7 @@ export default function NewCashTransactionPage() {
               onClick={() => setFormData({ ...formData, type: "income", supplier_id: "" })}
               className={`py-3 rounded-lg font-bold transition-all border flex items-center justify-center gap-2 ${
                 formData.type === "income"
-                  ? "bg-green-50 border-[var(--success)] text-[var(--success)]"
+                  ? "bg-green-500/10 text-green-400 border border-green-500/20 border-[var(--success)] text-[var(--success)]"
                   : "bg-[var(--background)] border-[var(--border)] text-[var(--text-secondary)]"
               }`}
             >
@@ -86,7 +86,7 @@ export default function NewCashTransactionPage() {
               onClick={() => setFormData({ ...formData, type: "expense", customer_id: "" })}
               className={`py-3 rounded-lg font-bold transition-all border flex items-center justify-center gap-2 ${
                 formData.type === "expense"
-                  ? "bg-red-50 border-[var(--danger)] text-[var(--danger)]"
+                  ? "bg-red-500/10 text-red-400 border border-red-500/20 border-[var(--danger)] text-[var(--danger)]"
                   : "bg-[var(--background)] border-[var(--border)] text-[var(--text-secondary)]"
               }`}
             >

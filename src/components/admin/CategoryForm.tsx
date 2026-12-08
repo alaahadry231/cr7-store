@@ -47,7 +47,7 @@ export default function CategoryForm() {
           إضافة تصنيف
         </button>
       </div>
-      {error && <p className="text-[var(--danger)] text-sm mt-3 bg-red-50 p-2 rounded-lg">{error}</p>}
+      {error && <p className="text-[var(--danger)] text-sm mt-3 bg-red-500/10 text-red-400 border border-red-500/20 p-2 rounded-lg">{error}</p>}
     </form>
   );
 }

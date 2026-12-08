@@ -58,7 +58,7 @@ export default async function AdminDashboard() {
         {/* رأس المال */}
         <div className="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 hover:shadow-md transition-shadow">
           <div className="flex items-center justify-between mb-3">
-            <div className="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center">
+            <div className="w-10 h-10 bg-blue-500/10 text-blue-400 border border-blue-500/20 rounded-lg flex items-center justify-center">
               <Package className="text-[var(--primary-blue)]" size={20} />
             </div>
             <ArrowUpRight className="text-[var(--success)]" size={20} />
@@ -70,7 +70,7 @@ export default async function AdminDashboard() {
         {/* الأرباح */}
         <div className="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 hover:shadow-md transition-shadow">
           <div className="flex items-center justify-between mb-3">
-            <div className="w-10 h-10 bg-green-50 rounded-lg flex items-center justify-center">
+            <div className="w-10 h-10 bg-green-500/10 text-green-400 border border-green-500/20 rounded-lg flex items-center justify-center">
               <TrendingUp className="text-[var(--success)]" size={20} />
             </div>
             <ArrowUpRight className={profit >= 0 ? "text-[var(--success)]" : "text-[var(--danger)]"} size={20} />
@@ -84,7 +84,7 @@ export default async function AdminDashboard() {
         {/* الصندوق */}
         <div className="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 hover:shadow-md transition-shadow">
           <div className="flex items-center justify-between mb-3">
-            <div className="w-10 h-10 bg-purple-50 rounded-lg flex items-center justify-center">
+            <div className="w-10 h-10 bg-purple-500/10 text-purple-400 border border-purple-500/20 rounded-lg flex items-center justify-center">
               <Wallet className="text-purple-600" size={20} />
             </div>
             <ArrowUpRight className={cashBalance >= 0 ? "text-[var(--success)]" : "text-[var(--danger)]"} size={20} />
@@ -122,7 +122,7 @@ export default async function AdminDashboard() {
           ) : (
             <div className="space-y-2">
               {lowStockProducts.map((p: any, idx: number) => (
-                <div key={idx} className="flex items-center justify-between p-3 bg-red-50 border border-red-100 rounded-lg">
+                <div key={idx} className="flex items-center justify-between p-3 bg-red-500/10 text-red-400 border border-red-500/20 border border-red-100 rounded-lg">
                   <span className="text-sm font-medium text-[var(--text-main)]">{p.name}</span>
                   <span className="text-xs font-bold text-[var(--danger)]">{p.quantity} / {p.min_quantity}</span>
                 </div>

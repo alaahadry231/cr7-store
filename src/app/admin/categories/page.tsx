@@ -47,7 +47,7 @@ export default async function AdminCategoriesPage() {
                 <tr key={cat.id} className="hover:bg-[var(--background)] transition-colors">
                   <td className="p-4 text-sm font-medium text-[var(--text-main)]">{cat.name}</td>
                   <td className="p-4 text-sm text-[var(--text-secondary)]">
-                    <span className="inline-flex px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-[var(--primary-blue)]">
+                    <span className="inline-flex px-2.5 py-1 rounded-full text-xs font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20 text-[var(--primary-blue)]">
                       {cat.product_count} منتج
                     </span>
                   </td>

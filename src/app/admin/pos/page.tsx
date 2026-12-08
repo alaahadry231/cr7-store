@@ -157,7 +157,7 @@ export default function POSPage() {
               <span className="font-bold text-[var(--text-main)] text-sm line-clamp-2">{p.name}</span>
               <div className="flex justify-between items-end mt-2">
                 <span className="text-[var(--primary-blue)] font-bold text-sm">{Number(p.sell_price).toLocaleString()}</span>
-                <span className={`text-xs px-1.5 py-0.5 rounded-md font-bold ${p.quantity > p.min_quantity ? 'bg-green-50 text-[var(--success)]' : 'bg-red-50 text-[var(--danger)]'}`}>
+                <span className={`text-xs px-1.5 py-0.5 rounded-md font-bold ${p.quantity > p.min_quantity ? 'bg-green-500/10 text-green-400 border border-green-500/20 text-[var(--success)]' : 'bg-red-500/10 text-red-400 border border-red-500/20 text-[var(--danger)]'}`}>
                   {p.quantity}
                 </span>
               </div>
@@ -174,7 +174,7 @@ export default function POSPage() {
         <div className="flex items-center gap-2 mb-4 border-b border-[var(--border)] pb-3">
           <ShoppingCart className="text-[var(--primary-blue)]" size={20} />
           <h2 className="font-bold text-[var(--text-main)]">سلة الطلب</h2>
-          <span className="bg-blue-50 text-[var(--primary-blue)] px-2 py-0.5 rounded-full text-xs mr-auto font-bold">{cart.length}</span>
+          <span className="bg-blue-500/10 text-blue-400 border border-blue-500/20 text-[var(--primary-blue)] px-2 py-0.5 rounded-full text-xs mr-auto font-bold">{cart.length}</span>
         </div>
 
         <div className="flex-1 overflow-y-auto space-y-2 mb-4 pr-1">
@@ -203,8 +203,8 @@ export default function POSPage() {
 
         {/* الدفع */}
         <div className="border-t border-[var(--border)] pt-3 space-y-3">
-          {error && <p className="text-[var(--danger)] text-xs bg-red-50 p-2 rounded">{error}</p>}
-          {success && <p className="text-[var(--success)] text-xs bg-green-50 p-2 rounded">{success}</p>}
+          {error && <p className="text-[var(--danger)] text-xs bg-red-500/10 text-red-400 border border-red-500/20 p-2 rounded">{error}</p>}
+          {success && <p className="text-[var(--success)] text-xs bg-green-500/10 text-green-400 border border-green-500/20 p-2 rounded">{success}</p>}
           
           <div className="grid grid-cols-2 gap-2">
             <button 

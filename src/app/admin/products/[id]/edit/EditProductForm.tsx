@@ -81,7 +81,7 @@ export default function EditProductForm({ params }: { params: Promise<{ id: stri
 
       <form onSubmit={handleSubmit} className="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 space-y-6 shadow-sm">
         {error && (
-          <div className="bg-red-50 border border-red-200 text-[var(--danger)] p-3 rounded-lg text-sm">{error}</div>
+          <div className="bg-red-500/10 text-red-400 border border-red-500/20 border border-red-200 text-[var(--danger)] p-3 rounded-lg text-sm">{error}</div>
         )}
 
         <div>

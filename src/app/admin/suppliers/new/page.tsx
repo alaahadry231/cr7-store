@@ -43,7 +43,7 @@ export default function NewSupplierPage() {
       </div>
 
       <form onSubmit={handleSubmit} className="bg-card border border-border rounded-xl p-6 space-y-6">
-        {error && <div className="bg-red-500/10 border border-red-500 text-red-500 p-3 rounded-lg text-sm">{error}</div>}
+        {error && <div className="bg-red-500/10 text-red-400 border border-red-500/200/10 border border-red-500 text-red-500 p-3 rounded-lg text-sm">{error}</div>}
 
         <div>
           <label className="block text-sm font-medium text-gray-400 mb-1">اسم المورد *</label>

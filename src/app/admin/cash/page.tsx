@@ -58,9 +58,9 @@ export default async function CashPage() {
                   <tr key={t.id} className="hover:bg-[var(--background)] transition-colors">
                     <td className="p-4">
                       {t.type === 'income' ? (
-                        <span className="inline-flex items-center gap-1.5 text-xs font-bold bg-green-50 text-[var(--success)] px-2.5 py-1 rounded-full"><ArrowUpCircle size={14} /> قبض</span>
+                        <span className="inline-flex items-center gap-1.5 text-xs font-bold bg-green-500/10 text-green-400 border border-green-500/20 text-[var(--success)] px-2.5 py-1 rounded-full"><ArrowUpCircle size={14} /> قبض</span>
                       ) : (
-                        <span className="inline-flex items-center gap-1.5 text-xs font-bold bg-red-50 text-[var(--danger)] px-2.5 py-1 rounded-full"><ArrowDownCircle size={14} /> دفع</span>
+                        <span className="inline-flex items-center gap-1.5 text-xs font-bold bg-red-500/10 text-red-400 border border-red-500/20 text-[var(--danger)] px-2.5 py-1 rounded-full"><ArrowDownCircle size={14} /> دفع</span>
                       )}
                     </td>
                     <td className={`p-4 text-sm font-bold ${t.type === 'income' ? 'text-[var(--success)]' : 'text-[var(--danger)]'}`}>

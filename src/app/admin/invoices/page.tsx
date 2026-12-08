@@ -23,8 +23,8 @@ export default async function InvoicesPage() {
   };
 
   const statusLabels: any = {
-    paid: { label: "مدفوعة", color: "bg-green-50 text-[var(--success)]" },
-    credit: { label: "آجل", color: "bg-yellow-50 text-[var(--warning)]" },
+    paid: { label: "مدفوعة", color: "bg-green-500/10 text-green-400 border border-green-500/20 text-[var(--success)]" },
+    credit: { label: "آجل", color: "bg-yellow-500/10 text-yellow-400 border border-yellow-500/20 text-[var(--warning)]" },
   };
 
   return (
@@ -83,9 +83,9 @@ export default async function InvoicesPage() {
                     <td className="p-4 text-sm font-mono text-[var(--text-main)] font-medium">#{inv.id}</td>
                     <td className="p-4">
                       <span className={`inline-flex px-2.5 py-1 rounded-full text-xs font-bold ${
-                        inv.type === 'sale' ? 'bg-green-50 text-[var(--success)]' :
-                        inv.type === 'purchase' ? 'bg-blue-50 text-[var(--primary-blue)]' :
-                        'bg-purple-50 text-purple-600'
+                        inv.type === 'sale' ? 'bg-green-500/10 text-green-400 border border-green-500/20 text-[var(--success)]' :
+                        inv.type === 'purchase' ? 'bg-blue-500/10 text-blue-400 border border-blue-500/20 text-[var(--primary-blue)]' :
+                        'bg-purple-500/10 text-purple-400 border border-purple-500/20 text-purple-600'
                       }`}>
                         {typeLabels[inv.type]}
                       </span>

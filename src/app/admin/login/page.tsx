@@ -54,7 +54,7 @@ export default function LoginPage() {
 
           <form onSubmit={handleLogin} className="space-y-4">
             {error && (
-              <div className="bg-red-50 border border-red-200 text-red-600 p-3 rounded-lg text-sm text-center">
+              <div className="bg-red-500/10 text-red-400 border border-red-500/20 border border-red-200 text-red-600 p-3 rounded-lg text-sm text-center">
                 {error}
               </div>
             )}

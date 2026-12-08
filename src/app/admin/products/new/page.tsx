@@ -59,7 +59,7 @@ export default function NewProductPage() {
       {/* الفورم */}
       <form onSubmit={handleSubmit} className="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 space-y-6 shadow-sm">
         {error && (
-          <div className="bg-red-50 border border-red-200 text-[var(--danger)] p-3 rounded-lg text-sm">{error}</div>
+          <div className="bg-red-500/10 text-red-400 border border-red-500/20 border border-red-200 text-[var(--danger)] p-3 rounded-lg text-sm">{error}</div>
         )}
 
         {/* اسم المنتج */}
@@ -128,7 +128,7 @@ export default function NewProductPage() {
         </div>
 
         {/* ملاحظة */}
-        <div className="bg-blue-50 border border-blue-100 p-4 rounded-lg flex items-start gap-3">
+        <div className="bg-blue-500/10 text-blue-400 border border-blue-500/20 border border-blue-100 p-4 rounded-lg flex items-start gap-3">
           <Info className="text-[var(--primary-blue)] shrink-0 mt-0.5" size={18} />
           <p className="text-sm text-[var(--primary-blue)]">
             ملاحظة: المنتج رح ينضاف بكمية 0. عشان تضيف كمية للمخزون، لازم تسجل <Link href="/admin/invoices/new" className="font-bold underline">فاتورة شراء</Link> أو <Link href="/admin/invoices/new" className="font-bold underline">بضاعة أول المدة</Link>.
