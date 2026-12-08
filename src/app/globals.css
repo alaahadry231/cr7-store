@@ -94,3 +94,35 @@ h1, h2, h3, h4, h5, h6 {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--text-secondary);
 }
+
+/* تحسين وضوح النصوص */
+body {
+  font-size: 16px;
+  font-weight: 500; /* بدل 400 */
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+/* تحسين وضوح النصوص الثانوية (الرمادية) */
+.text-\[var\(--text-secondary\)\] {
+  font-weight: 500;
+  font-size: 0.95rem; /* أكبر شوي من 0.875rem */
+}
+
+/* تحسين وضوح النصوص الصغيرة */
+.text-xs {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.text-sm {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* تحسين وضوح عناوين الجداول */
+th {
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+}
