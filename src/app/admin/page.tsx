@@ -98,8 +98,8 @@ export default async function AdminDashboard() {
         {/* المنتجات */}
         <div className="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 hover:shadow-md transition-shadow">
           <div className="flex items-center justify-between mb-3">
-            <div className="w-10 h-10 bg-orange-50 rounded-lg flex items-center justify-center">
-              <Package className="text-orange-600" size={20} />
+            <div className="w-10 h-10 bg-orange-500/10 rounded-lg flex items-center justify-center">
+              <Package className="text-orange-400" size={20} />
             </div>
           </div>
           <p className="text-sm text-[var(--text-secondary)] mb-1">عدد المنتجات</p>
