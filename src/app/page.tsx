@@ -9,7 +9,7 @@ export default function Home() {
           <h1 className="text-5xl font-bold text-blue-900 mb-3">CR7 Store</h1>
           <p className="text-slate-500 text-lg">نظام إدارة المحل والمخزون</p>
         </div>
-        <div className="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm">
+        <div className="bg-[var(--card)] border border-slate-200 rounded-2xl p-8 shadow-sm">
           <div className="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-4">
             <ShieldCheck className="text-blue-600" size={32} />
           </div>

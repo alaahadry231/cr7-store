@@ -76,7 +76,7 @@ export default async function AdminProductsPage() {
         </div>
       ) : (
         <div className="bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden shadow-sm">
-          <div className="p-4 border-b border-[var(--border)] bg-white">
+          <div className="p-4 border-b border-[var(--border)] bg-[var(--card)]">
             <div className="relative max-w-md">
               <Search className="absolute right-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]" size={18} />
               <input 
