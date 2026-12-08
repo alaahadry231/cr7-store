@@ -1,17 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  /* الوضع الداكن الدائم */
-  --background: #0F172A;      /* كحلي داكن */
-    --card: hsl(219, 59%, 11%);            /* كحلي فاتح شوي */
-  --text-main: #F1F5F9;       /* أبيض مائل للرمادي */
-  --text-secondary: lab(68.84% -0.32 -11.79);  /* رمادي فاتح */
-  --border: #636870;          /* حدود رمادية داكنة */
-  --primary-blue: #3B82F6;    /* أزرق فاتح */
-  --primary-navy: #1E3A8A;    /* كحلي */
-  --success: #22C55E;         /* أخضر */
-  --danger: #EF4444;          /* أحمر */
-  --warning: #FBBF24;         /* أصفر */
+  /* الوضع النهاري (Light Mode) - الافتراضي */
+  --background: #F8FAFC;
+  --card: #FFFFFF;
+  --text-main: #0F172A;
+  --text-secondary: #64748B;
+  --border: #E2E8F0;
+  --primary-blue: #2563EB;
+  --primary-navy: #172554;
+  --success: #16A34A;
+  --danger: #DC2626;
+  --warning: #F59E0B;
+}
+
+/* الوضع الليلي (Dark Mode) */
+.dark {
+  --background: #0F172A;
+  --card: hsl(219, 59%, 11%);
+  --text-main: #F1F5F9;
+  --text-secondary: lab(68.84% -0.32 -11.79);
+  --border: #636870;
+  --primary-blue: #3B82F6;
+  --primary-navy: #1E3A8A;
+  --success: #22C55E;
+  --danger: #EF4444;
+  --warning: #FBBF24;
 }
 
 @theme inline {
