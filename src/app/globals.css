@@ -20,7 +20,7 @@
   --card: hsl(219, 59%, 11%);
   --text-main: #F1F5F9;
   --text-secondary: lab(68.84% -0.32 -11.79);
-  --border: #636870;
+    --border: rgba(255, 255, 255, 0.08);
   --primary-blue: #3B82F6;
   --primary-navy: #1E3A8A;
   --success: #22C55E;
